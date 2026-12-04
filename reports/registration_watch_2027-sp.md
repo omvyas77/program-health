@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 3, 2026 snapshot, registration opened 31 days ago, on Nov 2, 2026. Gies lists 507 primary sections across 223 courses.
+As of the Dec 4, 2026 snapshot, registration opened 32 days ago, on Nov 2, 2026. Gies lists 507 primary sections across 223 courses.
 
 ## Sections added since registration opened
 
@@ -9,16 +9,13 @@ As of the Dec 3, 2026 snapshot, registration opened 31 days ago, on Nov 2, 2026.
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 2, 2026
+## Since the previous snapshot, Dec 3, 2026
 
-| Course | Primary sections | Added | Removed |
-|---|---:|---:|---:|
-| BUS 201 | 10 | 0 | 1 |
-| BUS 301 | 10 | 0 | 1 |
+No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 3, 2026 status pass, 165 of 507 Gies primary sections (32.5%) were closed, and 338 were Open (Restricted).
+As of the Dec 4, 2026 status pass, 163 of 507 Gies primary sections (32.1%) were closed, and 340 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
@@ -44,19 +41,15 @@ As of the Dec 3, 2026 status pass, 165 of 507 Gies primary sections (32.5%) were
 | FIN 464 | 2 |
 | FIN 536 | 1 |
 
-Since the Dec 2, 2026 pass:
+Since the Dec 3, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 201 | 1 | 2 | 0 |
-| ACCY 202 | 2 | 3 | 0 |
-| ACCY 312 | 2 | 3 | 0 |
-| ACCY 451 | 7 | 9 | 1 |
-| ACCY 574 | 2 | 3 | 0 |
-| BADM 211 | 8 | 7 | 1 |
-| BADM 449 | 8 | 7 | 1 |
-| BUS 301 | 7 | 6 | 1 |
-| FIN 300 | 3 | 5 | 0 |
+| ACCY 451 | 9 | 9 | 1 |
+| ACCY 574 | 3 | 2 | 1 |
+| ACCY 575 | 7 | 6 | 1 |
+| BADM 211 | 7 | 8 | 0 |
+| BADM 275 | 7 | 6 | 1 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
