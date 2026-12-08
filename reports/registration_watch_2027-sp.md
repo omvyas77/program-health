@@ -15,19 +15,20 @@ No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 7, 2026 status pass, 165 of 507 Gies primary sections (32.5%) were closed, and 338 were Open (Restricted).
+As of the Dec 8, 2026 status pass, 170 of 507 Gies primary sections (33.5%) were closed, and 333 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
 | ACCY 200 | 3 |
 | ACCY 202 | 3 |
 | ACCY 321 | 2 |
-| ACCY 375 | 1 |
 | ACCY 449 | 2 |
 | BADM 303 | 2 |
 | BADM 311 | 2 |
+| BADM 314 | 2 |
 | BADM 323 | 2 |
 | BADM 329 | 1 |
+| BADM 330 | 1 |
 | BADM 331 | 1 |
 | BADM 340 | 3 |
 | BADM 358 | 1 |
@@ -35,19 +36,35 @@ As of the Dec 7, 2026 status pass, 165 of 507 Gies primary sections (32.5%) were
 | BADM 366 | 2 |
 | BADM 382 | 1 |
 | BDI 367 | 1 |
+| BDI 475 | 1 |
 | BUS 302 | 2 |
+| FIN 241 | 1 |
 | FIN 423 | 2 |
 | FIN 434 | 1 |
 | FIN 464 | 2 |
 | FIN 536 | 1 |
 
-Since the Dec 6, 2026 pass:
+Since the Dec 7, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 451 | 9 | 8 | 1 |
-| BADM 550 | 2 | 3 | 0 |
-| BDI 475 | 1 | 0 | 1 |
+| ACCY 301 | 3 | 3 | 1 |
+| ACCY 302 | 4 | 5 | 0 |
+| ACCY 304 | 4 | 5 | 0 |
+| ACCY 312 | 2 | 2 | 1 |
+| ACCY 375 | 1 | 0 | 1 |
+| ACCY 574 | 3 | 2 | 1 |
+| ACCY 575 | 6 | 6 | 1 |
+| BADM 275 | 7 | 6 | 1 |
+| BADM 312 | 0 | 1 | 0 |
+| BADM 314 | 1 | 2 | 0 |
+| BADM 330 | 0 | 1 | 0 |
+| BADM 420 | 0 | 1 | 0 |
+| BADM 449 | 6 | 7 | 0 |
+| BDI 475 | 0 | 1 | 0 |
+| BUS 201 | 9 | 8 | 1 |
+| BUS 301 | 6 | 6 | 1 |
+| FIN 241 | 0 | 1 | 0 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
