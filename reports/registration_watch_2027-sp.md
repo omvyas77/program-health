@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 6, 2026 snapshot, registration opened 34 days ago, on Nov 2, 2026. Gies lists 507 primary sections across 223 courses.
+As of the Dec 7, 2026 snapshot, registration opened 35 days ago, on Nov 2, 2026. Gies lists 507 primary sections across 223 courses.
 
 ## Sections added since registration opened
 
@@ -9,13 +9,13 @@ As of the Dec 6, 2026 snapshot, registration opened 34 days ago, on Nov 2, 2026.
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 5, 2026
+## Since the previous snapshot, Dec 6, 2026
 
 No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 6, 2026 status pass, 166 of 507 Gies primary sections (32.7%) were closed, and 337 were Open (Restricted).
+As of the Dec 7, 2026 status pass, 165 of 507 Gies primary sections (32.5%) were closed, and 338 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
@@ -35,20 +35,19 @@ As of the Dec 6, 2026 status pass, 166 of 507 Gies primary sections (32.7%) were
 | BADM 366 | 2 |
 | BADM 382 | 1 |
 | BDI 367 | 1 |
-| BDI 475 | 1 |
 | BUS 302 | 2 |
 | FIN 423 | 2 |
 | FIN 434 | 1 |
 | FIN 464 | 2 |
 | FIN 536 | 1 |
 
-Since the Dec 5, 2026 pass:
+Since the Dec 6, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 312 | 3 | 2 | 1 |
-| BADM 275 | 6 | 7 | 0 |
-| FIN 418 | 0 | 1 | 0 |
+| ACCY 451 | 9 | 8 | 1 |
+| BADM 550 | 2 | 3 | 0 |
+| BDI 475 | 1 | 0 | 1 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
