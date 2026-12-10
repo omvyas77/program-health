@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 9, 2026 snapshot, registration opened 37 days ago, on Nov 2, 2026. Gies lists 505 primary sections across 223 courses.
+As of the Dec 10, 2026 snapshot, registration opened 38 days ago, on Nov 2, 2026. Gies lists 505 primary sections across 223 courses.
 
 ## Sections added since registration opened
 
@@ -9,12 +9,9 @@ As of the Dec 9, 2026 snapshot, registration opened 37 days ago, on Nov 2, 2026.
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 8, 2026
+## Since the previous snapshot, Dec 9, 2026
 
-| Course | Primary sections | Added | Removed |
-|---|---:|---:|---:|
-| BUS 201 | 9 | 0 | 1 |
-| BUS 301 | 9 | 0 | 1 |
+No Gies course gained or lost a primary section.
 
 ## Closed sections
 
