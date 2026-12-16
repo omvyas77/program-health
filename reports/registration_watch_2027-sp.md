@@ -15,7 +15,7 @@ No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 15, 2026 status pass, 180 of 502 Gies primary sections (35.9%) were closed, and 320 were Open (Restricted).
+As of the Dec 16, 2026 status pass, 181 of 501 Gies primary sections (36.1%) were closed, and 318 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
@@ -31,6 +31,7 @@ As of the Dec 15, 2026 status pass, 180 of 502 Gies primary sections (35.9%) wer
 | BADM 329 | 1 |
 | BADM 330 | 1 |
 | BADM 331 | 1 |
+| BADM 340 | 3 |
 | BADM 358 | 1 |
 | BADM 362 | 1 |
 | BADM 366 | 2 |
@@ -43,26 +44,28 @@ As of the Dec 15, 2026 status pass, 180 of 502 Gies primary sections (35.9%) wer
 | FIN 423 | 2 |
 | FIN 434 | 1 |
 | FIN 435 | 3 |
+| FIN 442 | 1 |
 | FIN 502 | 1 |
 | FIN 503 | 1 |
 | FIN 513 | 1 |
+| FIN 529 | 2 |
 | FIN 536 | 1 |
 | FIN 558 | 1 |
 | FIN 586 | 1 |
 | FIN 589 | 1 |
 
-Since the Dec 14, 2026 pass:
+Since the Dec 15, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 405 | 5 | 4 | 1 |
-| ACCY 512 | 1 | 2 | 0 |
-| ACCY 517 | 1 | 2 | 0 |
-| ACCY 575 | 6 | 6 | 1 |
-| BADM 211 | 6 | 7 | 1 |
-| BADM 314 | 1 | 2 | 0 |
-| FIN 442 | 1 | 0 | 1 |
-| FIN 464 | 2 | 1 | 1 |
+| ACCY 451 | 8 | 7 | 1 |
+| BADM 275 | 7 | 6 | 1 |
+| BADM 340 | 2 | 3 | 0 |
+| BADM 550 | 2 | 3 | 0 |
+| FIN 321 | 3 | 2 | 1 |
+| FIN 442 | 0 | 1 | 0 |
+| FIN 464 | 1 | 0 | 1 |
+| FIN 529 | 0 | 2 | 0 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
