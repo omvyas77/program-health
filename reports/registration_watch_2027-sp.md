@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 21, 2026 snapshot, registration opened 49 days ago, on Nov 2, 2026. Gies lists 500 primary sections across 222 courses.
+As of the Dec 22, 2026 snapshot, registration opened 50 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
 
 ## Sections added since registration opened
 
@@ -9,13 +9,16 @@ As of the Dec 21, 2026 snapshot, registration opened 49 days ago, on Nov 2, 2026
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 20, 2026
+## Since the previous snapshot, Dec 21, 2026
 
-No Gies course gained or lost a primary section.
+| Course | Primary sections | Added | Removed |
+|---|---:|---:|---:|
+| BADM 527 | 0 | 0 | 1 |
+| BADM 534 | 0 | 0 | 1 |
 
 ## Closed sections
 
-As of the Dec 21, 2026 status pass, 182 of 500 Gies primary sections (36.4%) were closed, and 317 were Open (Restricted).
+As of the Dec 22, 2026 status pass, 184 of 498 Gies primary sections (36.9%) were closed, and 313 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
@@ -32,6 +35,7 @@ As of the Dec 21, 2026 status pass, 182 of 500 Gies primary sections (36.4%) wer
 | BADM 330 | 1 |
 | BADM 331 | 1 |
 | BADM 340 | 3 |
+| BADM 346 | 1 |
 | BADM 358 | 1 |
 | BADM 362 | 1 |
 | BADM 366 | 2 |
@@ -55,20 +59,19 @@ As of the Dec 21, 2026 status pass, 182 of 500 Gies primary sections (36.4%) wer
 | FIN 586 | 1 |
 | FIN 589 | 1 |
 
-Since the Dec 20, 2026 pass:
+Since the Dec 21, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 449 | 1 | 2 | 0 |
-| ACCY 451 | 7 | 6 | 1 |
-| ACCY 517 | 1 | 1 | 1 |
-| ACCY 575 | 6 | 7 | 0 |
-| BADM 275 | 7 | 6 | 1 |
-| BADM 340 | 2 | 3 | 0 |
-| FIN 221 | 2 | 1 | 1 |
-| FIN 241 | 1 | 0 | 1 |
-| FIN 442 | 1 | 0 | 1 |
-| FIN 526 | 0 | 1 | 0 |
+| ACCY 302 | 5 | 4 | 1 |
+| ACCY 451 | 6 | 7 | 0 |
+| BADM 211 | 7 | 8 | 0 |
+| BADM 346 | 0 | 1 | 0 |
+| BADM 449 | 9 | 7 | 2 |
+| FIN 221 | 1 | 2 | 0 |
+| FIN 300 | 5 | 4 | 1 |
+| FIN 418 | 0 | 1 | 0 |
+| FIN 464 | 0 | 1 | 0 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
