@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 24, 2026 snapshot, registration opened 52 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
+As of the Dec 25, 2026 snapshot, registration opened 53 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
 
 ## Sections added since registration opened
 
@@ -9,13 +9,13 @@ As of the Dec 24, 2026 snapshot, registration opened 52 days ago, on Nov 2, 2026
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 23, 2026
+## Since the previous snapshot, Dec 24, 2026
 
 No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 24, 2026 status pass, 185 of 498 Gies primary sections (37.1%) were closed, and 312 were Open (Restricted).
+As of the Dec 25, 2026 status pass, 186 of 498 Gies primary sections (37.3%) were closed, and 311 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
@@ -57,15 +57,11 @@ As of the Dec 24, 2026 status pass, 185 of 498 Gies primary sections (37.1%) wer
 | FIN 586 | 1 |
 | FIN 589 | 1 |
 
-Since the Dec 23, 2026 pass:
+Since the Dec 24, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| BADM 211 | 8 | 9 | 0 |
-| BUS 301 | 6 | 7 | 0 |
-| FIN 221 | 1 | 2 | 0 |
-| FIN 321 | 2 | 3 | 0 |
-| FIN 526 | 1 | 0 | 1 |
+| ACCY 575 | 6 | 7 | 0 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
