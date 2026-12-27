@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 26, 2026 snapshot, registration opened 54 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
+As of the Dec 27, 2026 snapshot, registration opened 55 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
 
 ## Sections added since registration opened
 
@@ -9,18 +9,19 @@ As of the Dec 26, 2026 snapshot, registration opened 54 days ago, on Nov 2, 2026
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 25, 2026
+## Since the previous snapshot, Dec 26, 2026
 
 No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 26, 2026 status pass, 187 of 498 Gies primary sections (37.6%) were closed, and 309 were Open (Restricted).
+As of the Dec 27, 2026 status pass, 186 of 498 Gies primary sections (37.3%) were closed, and 311 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
 | ACCY 200 | 3 |
 | ACCY 201 | 3 |
+| ACCY 202 | 3 |
 | ACCY 321 | 2 |
 | ACCY 449 | 2 |
 | BADM 211 | 9 |
@@ -56,15 +57,16 @@ As of the Dec 26, 2026 status pass, 187 of 498 Gies primary sections (37.6%) wer
 | FIN 586 | 1 |
 | FIN 589 | 1 |
 
-Since the Dec 25, 2026 pass:
+Since the Dec 26, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 202 | 3 | 2 | 1 |
-| ACCY 512 | 1 | 2 | 0 |
-| BADM 449 | 6 | 7 | 0 |
-| FIN 300 | 5 | 6 | 0 |
-| FIN 529 | 2 | 1 | 1 |
+| ACCY 202 | 2 | 3 | 0 |
+| ACCY 517 | 1 | 0 | 1 |
+| ACCY 518 | 3 | 2 | 1 |
+| ACCY 575 | 7 | 7 | 1 |
+| BADM 352 | 1 | 2 | 0 |
+| BUS 301 | 7 | 6 | 1 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
