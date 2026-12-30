@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 29, 2026 snapshot, registration opened 57 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
+As of the Dec 30, 2026 snapshot, registration opened 58 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
 
 ## Sections added since registration opened
 
@@ -9,19 +9,18 @@ As of the Dec 29, 2026 snapshot, registration opened 57 days ago, on Nov 2, 2026
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 28, 2026
+## Since the previous snapshot, Dec 29, 2026
 
 No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 29, 2026 status pass, 188 of 498 Gies primary sections (37.8%) were closed, and 309 were Open (Restricted).
+As of the Dec 30, 2026 status pass, 187 of 498 Gies primary sections (37.6%) were closed, and 309 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
 | ACCY 200 | 3 |
 | ACCY 201 | 3 |
-| ACCY 202 | 3 |
 | ACCY 321 | 2 |
 | ACCY 449 | 2 |
 | BADM 211 | 9 |
@@ -58,19 +57,14 @@ As of the Dec 29, 2026 status pass, 188 of 498 Gies primary sections (37.8%) wer
 | FIN 586 | 1 |
 | FIN 589 | 1 |
 
-Since the Dec 28, 2026 pass:
+Since the Dec 29, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 302 | 4 | 5 | 0 |
-| ACCY 405 | 4 | 4 | 1 |
-| ACCY 451 | 7 | 7 | 1 |
-| BADM 275 | 7 | 6 | 1 |
-| BADM 352 | 2 | 1 | 1 |
-| BUS 301 | 6 | 7 | 0 |
-| FIN 241 | 0 | 1 | 0 |
-| FIN 442 | 0 | 1 | 0 |
-| FIN 536 | 1 | 0 | 1 |
+| ACCY 202 | 3 | 2 | 1 |
+| ACCY 304 | 5 | 4 | 1 |
+| ACCY 574 | 2 | 3 | 0 |
+| BADM 275 | 6 | 6 | 1 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
