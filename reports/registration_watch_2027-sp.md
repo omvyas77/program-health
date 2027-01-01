@@ -1,6 +1,6 @@
 # Spring 2027 registration watch
 
-As of the Dec 31, 2026 snapshot, registration opened 59 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
+As of the Jan 1, 2027 snapshot, registration opened 60 days ago, on Nov 2, 2026. Gies lists 498 primary sections across 220 courses.
 
 ## Sections added since registration opened
 
@@ -9,13 +9,13 @@ As of the Dec 31, 2026 snapshot, registration opened 59 days ago, on Nov 2, 2026
 | FIN 490 | 3 | 1 |
 | MBA 590 | 7 | 2 |
 
-## Since the previous snapshot, Dec 30, 2026
+## Since the previous snapshot, Dec 31, 2026
 
 No Gies course gained or lost a primary section.
 
 ## Closed sections
 
-As of the Dec 31, 2026 status pass, 188 of 498 Gies primary sections (37.8%) were closed, and 308 were Open (Restricted).
+As of the Jan 1, 2027 status pass, 187 of 498 Gies primary sections (37.6%) were closed, and 309 were Open (Restricted).
 
 | Course with every primary section closed | Sections |
 |---|---:|
@@ -41,8 +41,6 @@ As of the Dec 31, 2026 status pass, 188 of 498 Gies primary sections (37.8%) wer
 | BDI 475 | 1 |
 | BUS 201 | 9 |
 | BUS 302 | 2 |
-| FIN 241 | 1 |
-| FIN 300 | 6 |
 | FIN 412 | 1 |
 | FIN 423 | 2 |
 | FIN 434 | 1 |
@@ -57,11 +55,14 @@ As of the Dec 31, 2026 status pass, 188 of 498 Gies primary sections (37.8%) wer
 | FIN 586 | 1 |
 | FIN 589 | 1 |
 
-Since the Dec 30, 2026 pass:
+Since the Dec 31, 2026 pass:
 
 | Course | Closed before | Closed now | Reopened |
 |---|---:|---:|---:|
-| ACCY 451 | 7 | 8 | 0 |
+| ACCY 517 | 0 | 1 | 0 |
+| ACCY 575 | 7 | 7 | 1 |
+| FIN 241 | 1 | 0 | 1 |
+| FIN 300 | 6 | 5 | 1 |
 
 Enrollment status comes from the public course pages, read once a day at 8:14 am Central with permission from the university's Tech Services. Closed isn't the same as full, and Open (Restricted) means seats held for certain students; the closed share counts Closed only. A section added after registration opens can mean demand ran ahead of the schedule; it can also be a room or staffing change. Primary sections are lectures, lecture-discussions, online lectures, and seminars, not discussions or labs.
 
